@@ -4,35 +4,6 @@ A Deep Learning practical project completed as **PR 5 – Deep Learning** at **R
 
 This project develops a text-classification pipeline to predict whether an IMDB movie review expresses a positive or negative sentiment. It compares five deep learning models: ANN, SimpleRNN, LSTM, Stacked LSTM, and GRU.
 
----
-
-## Table of Contents
-
-1. [Project Overview](#project-overview)
-2. [Project Details](#project-details)
-3. [Objectives](#objectives)
-4. [Dataset](#dataset)
-5. [Technology Stack](#technology-stack)
-6. [Project Workflow](#project-workflow)
-7. [Text Preprocessing](#text-preprocessing)
-8. [Model Architectures](#model-architectures)
-9. [RNN Types Demonstrated](#rnn-types-demonstrated)
-10. [Training Configuration](#training-configuration)
-11. [Evaluation Metrics](#evaluation-metrics)
-12. [BPTT and Gradient Analysis](#bptt-and-gradient-analysis)
-13. [Experiments and Visualizations](#experiments-and-visualizations)
-14. [Model Comparison and Results](#model-comparison-and-results)
-15. [Sentiment Prediction](#sentiment-prediction)
-16. [How to Run the Project](#how-to-run-the-project)
-17. [Repository Structure](#repository-structure)
-18. [Video Demonstration](#video-demonstration)
-19. [Key Learnings](#key-learnings)
-20. [Limitations](#limitations)
-21. [Future Improvements](#future-improvements)
-22. [Author](#author)
-
----
-
 ## 1. Project Overview
 
 Sentiment Analysis is a Natural Language Processing (NLP) task used to identify the emotional polarity of text.
